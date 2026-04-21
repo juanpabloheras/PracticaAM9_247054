@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "79363201245",
+    "firebase_url": "https://practica10moviles-default-rtdb.firebaseio.com",
+    "project_id": "practica10moviles",
+    "storage_bucket": "practica10moviles.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:79363201245:android:c2ddff5356d8b8463ee334",
+        "android_client_info": {
+          "package_name": "mx.itson.practica10"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyDf-wk9jl0Xl5DOQeeuVM9r7_CyZA9C8OA"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
